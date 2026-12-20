@@ -11,7 +11,7 @@ issuer = "rsVM8WLYrejv4y6NPWUPJdDgXajrSzyBbC"
 currency = "ASN"
 name = "ASCEND"
 desc = "ASCEND with XRP. Transparency, simplicity and community growth."
-icon = "REPLACE_WITH_DIRECT_LOGO_IMAGE_URL"
+icon = "https://github.com/AscendXRPL/AscendXRPL/blob/main/B9D47955-3E9D-48F0-9937-289DCDC2764D.png"
 
 [[TOKENS.URLS]]
 url = "https://x.com/AscendXRPL"
