@@ -1,0 +1,19 @@
+TOML
+
+
+[[ACCOUNTS]]
+address = "rsVM8WLYrejv4y6NPWUPJdDgXajrSzyBbC"
+network = "main"
+desc = "ASCEND token issuer"
+
+[[TOKENS]]
+issuer = "rsVM8WLYrejv4y6NPWUPJdDgXajrSzyBbC"
+currency = "ASN"
+name = "ASCEND"
+desc = "ASCEND with XRP. Transparency, simplicity and community growth."
+icon = "REPLACE_WITH_DIRECT_LOGO_IMAGE_URL"
+
+[[TOKENS.URLS]]
+url = "https://x.com/AscendXRPL"
+type = "social"
+title = "ASCEND on X"
