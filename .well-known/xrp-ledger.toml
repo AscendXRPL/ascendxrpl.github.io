@@ -3,6 +3,12 @@ address = "rsVM8WLYrejv4y6NPWUPJdDgXajrSzyBbC"
 network = "main"
 desc = "ASCEND token issuer"
 
+[[ISSUERS]]
+address = "rsVM8WLYrejv4y6NPWUPJdDgXajrSzyBbC"
+name = "ASCEND"
+domain = "ascendxrpl.github.io"
+desc = "ASCEND token issuer"
+
 [[TOKENS]]
 issuer = "rsVM8WLYrejv4y6NPWUPJdDgXajrSzyBbC"
 currency = "ASN"
@@ -14,3 +20,4 @@ icon = "https://raw.githubusercontent.com/AscendXRPL/AscendXRPL/main/B9D47955-3E
 url = "https://x.com/AscendXRPL"
 type = "social"
 title = "ASCEND on X"
+
